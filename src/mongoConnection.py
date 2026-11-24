@@ -6,8 +6,8 @@ from pymongo.server_api import ServerApi
 load_dotenv()
 
 def connect():
-    uri = os.getenv("MONGO_URI"),
+    uri = os.getenv("MONGO_URI")
 
     client = MongoClient(uri, server_api=ServerApi('1'))
 
-    return client[os.getenv("MONGO_CLUSTER")]
+    return client[os.getenv("MONGO_DATABASE")]
