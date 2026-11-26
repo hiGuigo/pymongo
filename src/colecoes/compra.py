@@ -1,10 +1,8 @@
 from mongoConnection import connect
-
 from colecoes.comprador import encontrarCompradorUnico
 from colecoes.produto import listarProdutos
 
 database = connect()
-
 collection = database["compras"]
 
 # FUNÇÕES AUXILIARES

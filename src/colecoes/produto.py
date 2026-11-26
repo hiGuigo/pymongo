@@ -1,9 +1,7 @@
 from mongoConnection import connect
-
 from colecoes.vendedor import encontrarVendedorUnico
 
 database = connect()
-
 collection = database["produtos"]
 
 # FUNÇÕES AUXILIARES

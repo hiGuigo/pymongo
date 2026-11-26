@@ -2,7 +2,6 @@ from mongoConnection import connect
 from colecoes.produto import listarProdutos
 
 database = connect()
-
 collection = database["compradores"]
 
 #FUNÇÃO AUXILIAR

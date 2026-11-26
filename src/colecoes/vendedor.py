@@ -1,7 +1,6 @@
 from mongoConnection import connect
 
 database = connect()
-
 collection = database["vendedores"]
 
 # FUNÇÃO AUXILIAR

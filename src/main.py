@@ -1,11 +1,4 @@
 from itensMenu import itensVendedor, itensProduto, itensComprador, itensCompras
-import signal
-
-def handler(signum, frame):
-    print(" - Comando inválido")
-    return
-
-signal.signal(signal.SIGINT, handler)
 
 while True:
     print()
